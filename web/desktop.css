@@ -1,0 +1,69 @@
+nav{gap:clamp(7px,1.5vw,21px)}
+.liveNav i{width:7px;height:7px;border-radius:50%;background:#56e7bc;box-shadow:0 0 10px #39e8be90}
+.liveWord{font-size:.46em;color:var(--mint);letter-spacing:.09em;border:1px solid #337161;vertical-align:middle;border-radius:7px;background:#11332f;padding:5px 8px}
+.deskActions .primary{width:auto;margin:0;padding:11px 15px}
+.desktop,.deskMore{display:grid;grid-template-columns: minmax(295px, .85fr) minmax(0,1.8fr);gap:20px;align-items:start}
+.deskMore{margin-top:20px;grid-template-columns:1fr 1fr}
+.deskHero .hero{min-height:240px;background-position:60% 19%;padding:20px}
+.deskHero .btn{font-size:13px;padding:10px}
+.deskItems{padding:21px}
+.deskItems .path{margin:18px 0 32px}
+.deskItems .path button{flex:1}
+.deskItems .path img{width:100%;border-radius:8px}
+.deskItems p,.dc p,.whyD p{font-size:14px;line-height:1.55}
+.damageDesk{padding:22px;background:linear-gradient(145deg,#152235,#0f1726 55%)}
+.damageDesk .switcher{margin:19px 0 15px;width:100%;display:flex}
+.damageDesk .switcher button{flex:1}
+.statusline{display:flex;justify-content:space-between;font-size:13px;color:var(--sub);margin-bottom:13px;gap:6px;flex-wrap:wrap}
+.liveCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dc,.deskEmpty{border:1px solid #2c3b54;border-radius:13px;background:linear-gradient(#1b2b42,#111b2c);padding:15px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.deskEmpty{min-height:300px;border:1px dashed #455671;color:var(--sub);width:100%;height:auto}
+.dc.leader{border-color:#42d7b3;box-shadow:inset 0 2px #56e4c040,0 6px 25px #21fdda0b;background:linear-gradient(#173c40,#10252e 55%)}
+.dc>.between small{font-size:11px;font-weight:700;letter-spacing:1.4px}
+.face{flex-direction:column;min-height:112px;font-size:16px;justify-content:flex-start;line-height:1.28;overflow-wrap:anywhere}
+.face .augIcon{width:58px;height:58px;border-radius:15px}
+.face img{width:40px;height:40px;object-fit:contain}
+.dnum{font-size:34px;font-weight:750;line-height:1;text-align:center;letter-spacing:-1px}
+.dnum small{font-size:13px;font-weight:500;letter-spacing:0}
+.track{height:5px;background:#07101e;border-radius:5px}
+.track i{display:block;height:100%;border-radius:inherit;background:#83adf6}
+.leader .track i{background:var(--mint)}
+.leader .dnum,.focusD{color:var(--mint)}
+.dc p{flex:1;font-size:13px;margin:0}
+.splitScores{font-size:12px;color:var(--sub);line-height:1.85;border-top:1px solid #ffffff14;padding-top:8px}
+.dc .btn{margin:0;width:100%;padding:10px 4px;font-size:13px}
+.dc>.muted{font-size:12px}
+.whyD{padding:16px 18px;background:#0a181f;border-radius:10px;border-left:3px solid var(--mint);margin-top:17px}
+.whyD h3{font-size:16px;color:var(--mint);margin-bottom:6px}
+.noteD{display:block;margin-top:14px;font-size:12px;line-height:1.5}
+.desktop.compact{display:block}
+.compact .deskHero,.compact .dc p,.compact .splitScores,.compact .noteD{display:none}
+@media(max-width:1090px){.version{display:none}.desktop{grid-template-columns:1fr}.deskHero{display:grid;grid-template-columns:1fr 1fr}.deskHero .hero{min-height:175px}.bar{gap:11px}.deskItems{padding:16px}.deskItems .path{margin:9px 0 13px}}
+@media(max-width:810px){.deskHero,.deskMore{display:block}.deskMore section{margin-bottom:14px}.heading{flex-wrap:wrap;gap:11px}.deskActions{flex-wrap:wrap}.damageDesk{padding:13px}.dc{padding:10px}.liveCards{gap:7px}nav{overflow-x:auto;gap:11px}nav button{flex-shrink:0}}
+@media(max-width:620px){.liveCards{grid-template-columns:1fr}.deskEmpty{min-height:85px}.dc{display:grid;grid-template-columns:1fr auto;align-items:center}.dc>.between,.dc p,.splitScores,.track{grid-column:span 2}.face{flex-direction:row;min-height:0;text-align:left;justify-content:flex-start}.face .augIcon{width:40px;height:40px}.face img{width:30px;height:30px}.splitScores{display:flex;justify-content:space-between;flex-wrap:wrap}.dc>.btn,.dc>.muted{width:auto}.dnum{font-size:26px}.damageDesk .switcher button{padding:9px 4px}.dnum small{display:none}.deskActions .primary{font-size:13px}.compact .dc>.between{display:none}.compact .dc{gap:6px}}
+.isLive{--mint:#5ee9c9}
+.deskHero .path button img{width:100%;height:auto}
+.isLive .desktop .deskHero{order:initial}
+.dc .btn.primary{background:linear-gradient(110deg,#59f2cc,#3bd4bf);color:#08241e}
+@media(min-width:811px) and (max-width:970px){.bar{gap:7px}.bar strong{font-size:21px}.bar nav button{font-size:12px;gap:4px}.bar nav{gap:6px}}
+.goalBox{margin:0 0 18px;padding:17px 20px;border-radius:15px;background:linear-gradient(115deg,#112636,#141b2e);border:1px solid #2b3c53}
+.goalBox>.between{margin-bottom:13px;font-size:15px}
+.goalButtons{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.goalButtons button,.goalSwitch button{padding:10px 6px;border-radius:9px;color:#b8c5da;background:#0d1523;border:1px solid #283951}
+.goalButtons button[aria-pressed=true]{color:#05281e;background:#60e5c4;border-color:#60e5c4}
+.goalButtons button:hover,.goalSwitch button:hover{border-color:var(--mint)}
+.goalBox .goalSwitch{margin:12px 0 0;display:grid;grid-template-columns:repeat(3,1fr);width:100%;padding:0;background:transparent;border:none;gap:7px}
+.goalSwitch button.active{background:#1b3d43;color:#64eccb;border-color:#368a7d}
+.damageDesk>.statusline{margin:13px 0}
+.liveDetails{border-top:1px solid var(--line);margin:14px 0 20px;padding:14px 0}
+.vitals{display:flex;justify-content:space-between;gap:5px;margin:2px 0 20px;flex-wrap:wrap}
+.vitals span{font-size:11px;color:var(--sub)}
+.vitals b{display:block;color:var(--mint);font-size:14px;margin-top:6px}
+.foeLive{margin:12px 0;border-bottom:1px solid var(--line);padding-bottom:10px}
+.foeLive .row{margin:5px 0;flex-wrap:wrap;font-size:13px;gap:5px}
+.foeLive img{width:26px;height:26px;border-radius:5px}
+.foeLive small{margin-left:auto}
+.foeLive em{background:#223959;color:#bcd8ff;border-radius:5px;padding:4px;font-size:11px;font-style:normal}
+.candidate{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px;background:#1a3041;margin-bottom:12px;border-radius:12px}
+@media(max-width:900px){.goalButtons{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:540px){.goalBox{padding:10px}.goalButtons button,.goalSwitch button{font-size:12px;gap:5px}.goalButtons svg{display:none}.goalBox>.between small{font-size:11px}.goalBox .goalSwitch button{padding:7px 3px;white-space:normal}.damageDesk>.between h2{font-size:15px}}

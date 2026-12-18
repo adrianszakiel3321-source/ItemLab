@@ -1,0 +1,89 @@
+﻿ItemLab Desktop 0.3.1   |   Windows 11
+
+1. Rozpakuj CAŁY folder do nowego miejsca z prawem zapisu.
+   Nie kopiuj starego środowiska .venv. Jeśli używasz OCR, uruchom instalator
+   z nowego folderu. Do testów bez OCR wystarczy OFFLINE.cmd.
+2. Uruchom START.cmd. Okno aplikacji otwiera się w Edge lub Chrome.
+   Jeśli Python jest niedostępny, uruchamia się wariant offline.
+   W razie problemu otwórz OFFLINE.cmd lub web\index.html.
+   Aplikacja nie wymaga uruchamiania jako administrator.
+3. Przy domyślnym celu na pierwszym ekranie jest przykład Branda. Pod długą walkę zobaczysz
+   trzy karty S+ z wynikami 90, 95 i 82. Przełącz scenariusz na Na tanków.
+   Zmień kartę przyciskiem Zmień. Kliknij ikonę, aby poznać szczegóły.
+   Przyciskiem Mam tę kartę zapiszesz wybór w planerze. Do usunięcia
+   przedmiotu użyj zakładki Build i rywale i kliknij zajęty slot.
+   Mini panel upraszcza widok. Wielkość okna ustaw ręcznie za krawędź.
+4. Planer, ARAM Chaos, Przedmioty, Mechaniki i Comba mają ten sam interfejs
+   i lokalne dane co strona. Zewnętrzne filmy wymagają internetu.
+   Jeśli odtwarzacz odmawia osadzenia, użyj linku do YouTube przy nagraniu.
+   To oddzielna kopia. Nie synchronizuje ustawień i aktualizacji ze stroną.
+
+NOWE W 0.3
+W LIVE, mini panelu i ARAM Chaos masz sześć celów, każdy z trzema wariantami.
+• Obrażenia — combo, długa walka albo walka przeciw tankom.
+• Tankowanie — pancerz, ogólna wytrzymałość albo odporność na magię.
+• Kontrola — inicjacja, zatrzymywanie rywali lub ochrona tyłów.
+• Wsparcie — leczenie, osłony lub wzmacnianie drużyny.
+• Mobilność — pościg, uniki lub odwrót.
+• Balans — ofensywa, uniwersalny albo defensywa.
+Zmiana celu przelicza te same oferty. Kliknij Demo ponownie, żeby wczytać
+trzy przykładowe karty wybranego celu. Demo zastępuje ręczny zestaw ARAM.
+W trybie serwera wybór zapisuje się w priorytet.txt obok aplikacji. W trybie
+offline ustawienia są osobne i zależą od pamięci przeglądarki.
+Cel zmienia ocenę augmentów. Plan zakupów nadal zależy od postaci,
+ekwipunku, posiadanych ulepszeń i przeciwników.
+
+Pełny panel LIVE pokazuje AD, AP, złoto, poziomy, K/D/A i przedmioty
+zwrócone przez lokalny klient gry. Przy rywalach MR i Panc. oznaczają
+rozpoznaną statystykę przedmiotu, bez zgadywania dokładnej odporności.
+Nieznane przedmioty rywali wyświetlają się jako numery. Planer uwzględnia
+tylko przedmioty znajdujące się w katalogu. Mały panel ukrywa te szczegóły.
+
+Po zniknięciu oferty OCR może rozpoznać nazwę wcześniej oferowanego
+ulepszenia, jeśli widzisz ją osobno w środkowej części ekranu przez dwa
+odczyty. Potwierdź lub odrzuć propozycję. Jeśli aplikacja nic nie wykryje,
+dodaj posiadane ulepszenie w rankingu. Samo zniknięcie kart nie potwierdza
+wyboru. Podczas gry stosuj wyłącznie funkcje dopuszczone przez Riot.
+
+Połączenie z grą i OCR są opcjonalne.
+• START.cmd wykorzysta dostępny Python 3.10+ dla lokalnego serwera.
+  W razie braku Pythona podstawowy interfejs działa z plików.
+• Do czytania nazw z ekranu zamknij aplikację, uruchom INSTALUJ_OCR.cmd
+  i poczekaj na komunikat „OCR gotowy”. Wymagany jest jeden Python x64
+  z wersji 3.10–3.13, z modułami pip i venv. Wystarczy np. Python 3.11.
+  Skrypt tworzy środowisko .venv w nowym folderze i pobiera pakiety z PyPI.
+  Nie używa starego .venv ani nie zmienia systemowej polityki skryptów.
+  Jeśli brakuje zgodnego Pythona, instalator zaproponuje instalację 3.12 przez py, gdy ten jest dostępny. T oznacza zgodę, N pomija instalację.
+• Ponownie uruchom START.cmd. Włącz LIVE uruchamia odczyt dopiero po kliknięciu.
+  Ustaw LoL w oknie bez ramek. Umieść panel obok kart. F8 minimalizuje
+  i przywraca osobne okno, o ile skrót jest wolny. Zwykła karta przeglądarki
+  może nie obsłużyć przypinania. Minimalizacja nie wyłącza skanowania.
+  Wyłącz LIVE przed zamknięciem. Po zamknięciu lokalny serwer czeka
+  do 95 sekund na ponowne połączenie. Nie ma autostartu przy logowaniu.
+• Klient na 127.0.0.1:2999 udostępnia dane o postaci, przedmiotach i drużynach.
+  Połączenie lokalne z certyfikatem klienta ma wyłączoną weryfikację TLS
+  wyłącznie dla tego jednego adresu. Serwer panelu nasłuchuje tylko na
+  127.0.0.1 na losowym porcie. Zmiana portu oznacza osobny zapis ustawień.
+• OCR odczytuje środek ekranu tylko dla aktywnego okna League of Legends.exe.
+  Widoczne okna mogą zasłaniać fragment gry. Obraz pozostaje w pamięci lokalnej,
+  bez zapisu i wysyłania. Dwa zgodne odczyty trzech nazw aktualizują karty.
+  Stary odczyt może utrzymać się przez 12 sekund. Zweryfikuj nazwy po przerzucie.
+  Po ręcznej korekcie kliknij Wyczyść, aby wznowić zmiany automatyczne.
+  Program nie wykonuje wyboru w grze. Posiadane augmenty oznacz samodzielnie.
+• To prototyp bez akceptacji Riot. Odczyt w prawdziwym meczu na Windows,
+  wydajność, F8 i przypinanie okna wymagają testów. Przed użyciem w meczu
+  sprawdź wymogi rejestracji, audytu i zasady Riot dotyczące nakładek.
+  https://developer.riotgames.com/docs/lol
+  https://developer.riotgames.com/policies/general
+
+Oceny 0–99 oznaczają względne dopasowanie pod obrażenia, a nie procenty,
+pomiar DPS ani gwarancję wygranej. Zależą od profilu bohatera, przedmiotów,
+posiadanych augmentów i scenariusza walki. W części przypadków są ogólne.
+Dane zamrożone na wersji 26.24. Opracowanie i tłumaczenia ItemLab na podstawie
+ARAM Mayhem https://arammayhem.com/data/ (16.12.2026) CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/ oraz CommunityDragon.
+Grafiki © Riot Games. Licencja czcionki Inter w web/LICENSE.txt.
+ItemLab isn't endorsed by Riot Games and doesn't reflect the views or opinions
+of Riot Games or anyone officially involved in producing or managing Riot Games
+properties. Riot Games, and all associated properties are trademarks or
+registered trademarks of Riot Games, Inc.
